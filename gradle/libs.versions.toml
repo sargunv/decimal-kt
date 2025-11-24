@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.2.21"
 kotlinx-kover = "0.9.3"
-vanniktech-publish = "0.34.0"
+vanniktech-publish = "0.35.0"
 dokka = "2.1.0"
 semver = "0.8.0"
 mkdocs-build = "4.0.1"
