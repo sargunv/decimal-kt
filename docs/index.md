@@ -1,20 +1,17 @@
 # Decimal for Kotlin
 
-Decimal-kt is a Kotlin Multiplatform library that provides utilities for decimal
-arithmetic.
+Decimal-kt is a Kotlin Multiplatform library that provides utilities for decimal arithmetic.
 
 ## Features
 
-- `FixedDecimal` type for fixed-point decimal arithmetic at four decimal places
-  of precision
+- `FixedDecimal` type for fixed-point decimal arithmetic at four decimal places of precision
 - Multiplatform support for JVM, JS, Native, and WASM targets
 
 ## Overview
 
-`FixedDecimal` is a value class that internally stores decimal numbers as a
-`Long` with exactly four decimal places of precision. This approach eliminates
-the rounding errors common with floating-point arithmetic, making it suitable
-for precisely representing currency amounts.
+`FixedDecimal` is a value class that internally stores decimal numbers as a `Long` with exactly four
+decimal places of precision. This approach eliminates the rounding errors common with floating-point
+arithmetic, making it suitable for precisely representing currency amounts.
 
 ```kotlin
 // Prints "3.5199999999999996"
