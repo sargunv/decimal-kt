@@ -8,13 +8,11 @@
 
 ## Introduction
 
-Decimal-kt is a Kotlin Multiplatform library that provides utilities for decimal
-arithmetic.
+Decimal-kt is a Kotlin Multiplatform library that provides utilities for decimal arithmetic.
 
 Features:
 
-- `FixedDecimal` type for fixed-point decimal arithmetic suitable for currency
-  amounts.
+- `FixedDecimal` type for fixed-point decimal arithmetic suitable for currency amounts.
 - Multiplatform support for JVM, JS, Native, and WASM targets.
 
 ## Getting Started
@@ -27,5 +25,4 @@ dependencies {
 }
 ```
 
-See the [project site](https://code.sargunv.dev/decimal-kt/) for more info and
-examples.
+See the [project site](https://code.sargunv.dev/decimal-kt/) for more info and examples.

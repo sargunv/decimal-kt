@@ -20,17 +20,15 @@
 
 ## Code Style
 
-- All public APIs must be documented (detekt enforces
-  UndocumentedPublicClass/Function/Property)
+- All public APIs must be documented (detekt enforces UndocumentedPublicClass/Function/Property)
 - Format code and dump ABI with pre-commit hooks before committing
 
 ## Commit Guidelines
 
-Never make a commit unless explicitly asked to do so. Such permission only
-extends to that one commit, not to future commits in that session.
+Never make a commit unless explicitly asked to do so. Such permission only extends to that one
+commit, not to future commits in that session.
 
-When making commits, always include a signoff in the commit message following
-this format:
+When making commits, always include a signoff in the commit message following this format:
 
 ```
 🤖 Generated with [Agent Name](https://agent-url)
@@ -44,8 +42,6 @@ Examples:
   `Co-Authored-By: Claude <noreply@anthropic.com>`
 - OpenCode: `🤖 Generated with [OpenCode](https://opencode.ai)` and
   `Co-Authored-By: OpenCode <noreply@opencode.ai>`
-- Amp: `🤖 Generated with [Amp](https://ampcode.com)` and
-  `Co-Authored-By: Amp <amp@ampcode.com>`
+- Amp: `🤖 Generated with [Amp](https://ampcode.com)` and `Co-Authored-By: Amp <amp@ampcode.com>`
 
-Each coding agent should use their own Author and URL but maintain the same
-format.
+Each coding agent should use their own Author and URL but maintain the same format.
