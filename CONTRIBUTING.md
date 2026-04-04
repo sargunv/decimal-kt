@@ -12,10 +12,8 @@ This also installs the pre-commit hook via `hk install --mise`.
 
 ## IDE
 
-Install the
-[dprint VS Code extension](https://marketplace.visualstudio.com/items?itemName=dprint.dprint) (or
-the equivalent for your editor) and enable **format on save**. dprint handles Kotlin (via ktfmt),
-JSON, YAML, and TOML.
+Install the [dprint](https://plugins.jetbrains.com/plugin/18192-dprint) plugin for format-on-save
+support. dprint handles Kotlin (via ktfmt), JSON, YAML, and TOML.
 
 ## Formatting
 
